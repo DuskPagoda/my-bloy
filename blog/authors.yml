@@ -1,0 +1,9 @@
+admin:
+  name: '云原生技术分享'
+  title: 'AI & 云原生技术博主'
+  url: https://github.com/yourusername
+  image_url: https://avatars.githubusercontent.com/u/1?v=4
+  page: true
+  socials:
+    github: yourusername
+    x: yourusername

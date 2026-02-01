@@ -1,0 +1,64 @@
+ai:
+  label: 'AI'
+  permalink: /ai
+  description: '人工智能、机器学习、大模型相关技术'
+
+云原生:
+  label: '云原生'
+  permalink: /cloud-native
+  description: 'Kubernetes、Docker、微服务、Service Mesh'
+
+运维:
+  label: '运维'
+  permalink: /ops
+  description: 'DevOps、SRE、自动化运维、监控告警'
+
+kubernetes:
+  label: 'Kubernetes'
+  permalink: /kubernetes
+  description: 'K8s 集群管理与实践'
+
+docker:
+  label: 'Docker'
+  permalink: /docker
+  description: '容器技术与实践'
+
+devops:
+  label: 'DevOps'
+  permalink: /devops
+  description: '开发运维一体化'
+
+sre:
+  label: 'SRE'
+  permalink: /sre
+  description: '站点可靠性工程'
+
+prometheus:
+  label: 'Prometheus'
+  permalink: /prometheus
+  description: '监控告警系统'
+
+service-mesh:
+  label: 'Service Mesh'
+  permalink: /service-mesh
+  description: '服务网格技术'
+
+大模型:
+  label: '大模型'
+  permalink: /llm
+  description: 'LLM、ChatGPT 等大语言模型'
+
+自动化:
+  label: '自动化'
+  permalink: /automation
+  description: '自动化工具与流程'
+
+监控:
+  label: '监控'
+  permalink: /monitoring
+  description: '系统监控与可观测性'
+
+最佳实践:
+  label: '最佳实践'
+  permalink: /best-practice
+  description: '行业最佳实践分享'

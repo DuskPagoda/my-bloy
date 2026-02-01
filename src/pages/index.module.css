@@ -1,0 +1,432 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+/* Hero Banner - 清新简约风格 */
+.heroBanner {
+  padding: 5rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border-bottom: 1px solid #d1fae5;
+}
+
+.heroBanner .hero__title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #065f46;
+}
+
+.heroBanner .hero__subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: #047857;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 3rem 1rem;
+  }
+  
+  .heroBanner .hero__title {
+    font-size: 2.2rem;
+  }
+  
+  .heroBanner .hero__subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* Main Content */
+.mainContent {
+  padding: 3rem 0;
+}
+
+/* Categories Section - 简约卡片风格 */
+.categoriesSection {
+  margin-bottom: 4rem;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.categoryCard {
+  background: var(--ifm-card-background-color);
+  border-radius: 0.75rem;
+  padding: 1.75rem;
+  transition: all 0.2s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.categoryCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #10b981;
+}
+
+[data-theme='dark'] .categoryCard {
+  border-color: #374151;
+}
+
+[data-theme='dark'] .categoryCard:hover {
+  border-color: #34d399;
+}
+
+.categoryLink {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.categoryIcon {
+  font-size: 2rem;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.categoryContent {
+  flex: 1;
+}
+
+.categoryTitle {
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+[data-theme='dark'] .categoryTitle {
+  color: #f3f4f6;
+}
+
+.categoryDesc {
+  color: #6b7280;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+[data-theme='dark'] .categoryDesc {
+  color: #9ca3af;
+}
+
+/* Blog Layout - 双栏布局 */
+.blogLayout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 996px) {
+  .blogLayout {
+    grid-template-columns: 1fr;
+  }
+  
+  .categories {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Main Column */
+.mainColumn {
+  min-width: 0;
+}
+
+.sectionTitle {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #e5e7eb;
+  color: #111827;
+  font-weight: 600;
+}
+
+[data-theme='dark'] .sectionTitle {
+  border-bottom-color: #374151;
+  color: #f3f4f6;
+}
+
+/* Recent Posts - 清爽卡片风格 */
+.recentPosts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.postCard {
+  background: var(--ifm-card-background-color);
+  border-radius: 0.75rem;
+  padding: 1.75rem;
+  transition: all 0.2s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.postCard:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+  border-color: #d1d5db;
+}
+
+[data-theme='dark'] .postCard {
+  border-color: #374151;
+}
+
+[data-theme='dark'] .postCard:hover {
+  border-color: #4b5563;
+}
+
+.postMeta {
+  margin-bottom: 0.75rem;
+}
+
+.postDate {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+[data-theme='dark'] .postDate {
+  color: #9ca3af;
+}
+
+.postTitle {
+  margin-bottom: 0.875rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.postTitle a {
+  color: #111827;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.postTitle a:hover {
+  color: #10b981;
+}
+
+[data-theme='dark'] .postTitle a {
+  color: #f3f4f6;
+}
+
+[data-theme='dark'] .postTitle a:hover {
+  color: #34d399;
+}
+
+.postExcerpt {
+  color: #6b7280;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+[data-theme='dark'] .postExcerpt {
+  color: #9ca3af;
+}
+
+.postTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  background: #f3f4f6;
+  color: #374151;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid #e5e7eb;
+}
+
+[data-theme='dark'] .tag {
+  background: #374151;
+  color: #d1d5db;
+  border-color: #4b5563;
+}
+
+.viewMore {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* Sidebar - 简约风格 */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: 2rem;
+  height: fit-content;
+}
+
+.sidebarCard {
+  background: var(--ifm-card-background-color);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+[data-theme='dark'] .sidebarCard {
+  border-color: #374151;
+}
+
+.sidebarTitle {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  color: #111827;
+  font-weight: 600;
+}
+
+[data-theme='dark'] .sidebarTitle {
+  border-bottom-color: #374151;
+  color: #f3f4f6;
+}
+
+.sidebarText {
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+[data-theme='dark'] .sidebarText {
+  color: #9ca3af;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.statItem {
+  padding: 0.75rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+}
+
+[data-theme='dark'] .statItem {
+  background: #1f2937;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #10b981;
+  margin-bottom: 0.25rem;
+}
+
+[data-theme='dark'] .statValue {
+  color: #34d399;
+}
+
+.statLabel {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+[data-theme='dark'] .statLabel {
+  color: #9ca3af;
+}
+
+/* Tag Cloud */
+.tagCloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tagItem {
+  background: #f3f4f6;
+  color: #374151;
+  padding: 0.4rem 0.85rem;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  text-decoration: none;
+  transition: all 0.2s;
+  border: 1px solid #e5e7eb;
+}
+
+.tagItem:hover {
+  background: #10b981;
+  color: white;
+  border-color: #10b981;
+  transform: translateY(-1px);
+}
+
+[data-theme='dark'] .tagItem {
+  background: #374151;
+  color: #d1d5db;
+  border-color: #4b5563;
+}
+
+[data-theme='dark'] .tagItem:hover {
+  background: #34d399;
+  color: #111827;
+  border-color: #34d399;
+}
+
+/* Subscribe Card - 清新风格 */
+.subscribeCard {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  border: 1px solid #6ee7b7;
+}
+
+.subscribeCard .sidebarTitle {
+  color: #065f46;
+  border-bottom-color: rgba(6, 95, 70, 0.2);
+}
+
+.subscribeCard .sidebarText {
+  color: #047857;
+}
+
+[data-theme='dark'] .subscribeCard {
+  background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+  border-color: #059669;
+}
+
+[data-theme='dark'] .subscribeCard .sidebarTitle {
+  color: #d1fae5;
+  border-bottom-color: rgba(209, 250, 229, 0.2);
+}
+
+[data-theme='dark'] .subscribeCard .sidebarText {
+  color: #a7f3d0;
+}
+
+/* Dark mode adjustments - 简约风格 */
+[data-theme='dark'] .categoryCard,
+[data-theme='dark'] .postCard,
+[data-theme='dark'] .sidebarCard {
+  background: var(--ifm-background-surface-color);
+}

@@ -1,0 +1,226 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  /* 主色调 - 清新蓝绿色系 */
+  --ifm-color-primary: #10b981;
+  --ifm-color-primary-dark: #0ea472;
+  --ifm-color-primary-darker: #0d9b6b;
+  --ifm-color-primary-darkest: #0a8058;
+  --ifm-color-primary-light: #12ce90;
+  --ifm-color-primary-lighter: #13d797;
+  --ifm-color-primary-lightest: #2ee0a5;
+  
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.05);
+  
+  /* 卡片背景 */
+  --ifm-card-background-color: #ffffff;
+  --ifm-background-surface-color: #f9fafb;
+  --ifm-background-color: #ffffff;
+  
+  /* 字体 */
+  --ifm-font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  
+  /* 圆角 */
+  --ifm-global-radius: 0.5rem;
+  
+  /* 阴影 */
+  --ifm-global-shadow-lw: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --ifm-global-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --ifm-global-shadow-tl: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #34d399;
+  --ifm-color-primary-dark: #1fc486;
+  --ifm-color-primary-darker: #1dba7e;
+  --ifm-color-primary-darkest: #189968;
+  --ifm-color-primary-light: #49d7a5;
+  --ifm-color-primary-lighter: #5edaad;
+  --ifm-color-primary-lightest: #88e3c1;
+  
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  
+  --ifm-card-background-color: #1e1e1e;
+  --ifm-background-surface-color: #242526;
+}
+
+/* 全局样式优化 */
+body {
+  font-family: var(--ifm-font-family-base);
+  line-height: 1.7;
+  color: #374151;
+}
+
+[data-theme='dark'] body {
+  color: #e5e7eb;
+}
+
+/* 滑动效果 */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 链接样式 */
+a {
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* 按钮样式优化 - 简约风格 */
+.button {
+  transition: all 0.2s ease;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  box-shadow: none;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.button--primary {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  border: none;
+}
+
+/* 导航栏优化 - 轻简风格 */
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #f3f4f6;
+  box-shadow: none;
+}
+
+[data-theme='dark'] .navbar {
+  background: rgba(26, 26, 30, 0.95);
+  border-bottom: 1px solid #374151;
+}
+
+/* 博客列表页样式 */
+.blog-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 代码块样式 - 清爽风格 */
+code {
+  background-color: #f3f4f6;
+  border-radius: 0.375rem;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.9em;
+  border: 1px solid #e5e7eb;
+}
+
+[data-theme='dark'] code {
+  background-color: #374151;
+  border-color: #4b5563;
+}
+
+/* 响应式图片 */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 底部栏优化 - 简约风格 */
+.footer {
+  background: #f9fafb;
+  padding-top: 3rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+[data-theme='dark'] .footer {
+  background: #1a1a1e;
+  border-top: 1px solid #374151;
+}
+
+.footer__title {
+  color: #111827;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.3px;
+}
+
+[data-theme='dark'] .footer__title {
+  color: #f3f4f6;
+}
+
+.footer__item {
+  line-height: 2;
+}
+
+.footer__link-item {
+  color: #6b7280;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.footer__link-item:hover {
+  color: #10b981;
+  text-decoration: none;
+}
+
+[data-theme='dark'] .footer__link-item {
+  color: #9ca3af;
+}
+
+[data-theme='dark'] .footer__link-item:hover {
+  color: #34d399;
+}
+
+.footer__copyright {
+  color: #9ca3af;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.875rem;
+}
+
+[data-theme='dark'] .footer__copyright {
+  border-top: 1px solid #374151;
+  color: #6b7280;
+}
+
+/* Logo 优化 */
+.navbar__logo {
+  height: 2.2rem;
+  width: 2.2rem;
+  margin-right: 0.75rem;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.navbar__logo img {
+  object-fit: contain;
+  height: 100%;
+  width: 100%;
+}
+
+.navbar__title {
+  font-weight: 700;
+  font-size: 1.2rem;
+  vertical-align: middle;
+}
+
+/* 标签云优化 - 简约风格 */
+.tag {
+  transition: all 0.2s ease;
+}
+
+.tag:hover {
+  transform: translateY(-1px);
+}
